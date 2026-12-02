@@ -1,0 +1,31 @@
+同一个多格骨牌可以有多少种不同素因子？  ·  2026-12-02
+
+从这两个文件开始读
+  任意面积-常数项公式与证明.txt
+    任意 n 的完整有限表达式、连通性引理、双向证明及 6 格手算例。
+  素因子唯一-分类定理与证明.txt
+    全部 n≥2 的 M(n)=1 分类、所有其余 n 的双铺法构造、9 格不可能性证明、
+    不存在最终常系数线性递推的推论，以及 14～17 四个数值猜测的最优性证明。
+
+结论的边界
+  * 对所有 n 有精确公式和算法；不能保证大 n 在现有机器上算得快。
+  * M(n)=1 恰在素数与 4、9 上成立。其余 n≥2 的 M(n)≥2，这个不等式
+    不代表每个这样的面积都等于 2。
+  * 原条目列作猜值的 M(14),M(15),M(16),M(17) 分别为 10,3,12,1。
+  * 定义为边连通、可翻面、允许有洞的自由多格骨牌；单格不算素。
+    不主张整个 OEIS 数表无误、首次发表、外部同行评议或 OEIS 官方收录。
+
+怎样复算（数学运算只用 Python 3.10+ 标准库，不要加 -O；先进入本目录）
+  python -B -m unittest -v test_factor_polynomial test_level_one test_general test_research
+  python -B factor_polynomial.py 1 2 3 4 5 6 7 8 9 10 11 --out polynomial-checks.json
+  python -B audit_hamilton.py --out hamilton-audit.json
+  python -B test_level_one.py --report level-one-checks.json
+  python -B level_one.py 25 --cert 25格-双铺法.json
+  python -B general_solver.py 14 15 16 17
+
+本轮运行：23 项测试全部通过。常数项公式与独立几何求解器在 1～11 逐项
+对照；14～17 另有独立有限审计。25格-双铺法.png 可直接打开；重画这个
+可选演示图需 Pillow 和中文字体，不影响任何数学证明或复算。
+
+已有的任意面积带最优轮廓的搜索算法见“任意面积-通解与证明.txt”；
+1～23 与 1009 的逐格求值结果在 exact-results.json。

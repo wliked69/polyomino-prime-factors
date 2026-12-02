@@ -1,0 +1,125 @@
+{
+  "14": {
+    "n": 14,
+    "maximum": 10,
+    "number_of_inequivalent_maximizers": 3,
+    "example": [
+      ".#####",
+      ".####.",
+      "#####."
+    ],
+    "example_factor_counts_by_area": {
+      "2": 1,
+      "7": 9
+    },
+    "largest_proper_divisor": 7,
+    "prime_catalog_sizes": {
+      "2": 1,
+      "7": 108
+    },
+    "bound_without_largest_size": 1,
+    "candidate_free_boards": 7651,
+    "histogram_of_number_of_largest_size_factors": {
+      "1": 7272,
+      "2": 141,
+      "3": 102,
+      "4": 58,
+      "5": 41,
+      "6": 26,
+      "7": 8,
+      "9": 3
+    },
+    "all_unpruned_layers": {
+      "9": {
+        "boards": 3,
+        "largest_total_in_layer": 10
+      }
+    }
+  },
+  "15": {
+    "n": 15,
+    "maximum": 3,
+    "number_of_inequivalent_maximizers": 18,
+    "example": [
+      ".######",
+      "######.",
+      "###...."
+    ],
+    "example_factor_counts_by_area": {
+      "3": 2,
+      "5": 1
+    },
+    "largest_proper_divisor": 5,
+    "prime_catalog_sizes": {
+      "3": 2,
+      "5": 12
+    },
+    "bound_without_largest_size": 2,
+    "candidate_free_boards": 28843,
+    "histogram_of_number_of_largest_size_factors": {
+      "1": 28823,
+      "2": 20
+    },
+    "all_unpruned_layers": {
+      "2": {
+        "boards": 20,
+        "largest_total_in_layer": 3
+      },
+      "1": {
+        "boards": 28823,
+        "largest_total_in_layer": 3
+      }
+    }
+  },
+  "16": {
+    "n": 16,
+    "maximum": 12,
+    "number_of_inequivalent_maximizers": 1,
+    "example": [
+      "..###.",
+      ".#####",
+      "#####.",
+      ".###.."
+    ],
+    "example_factor_counts_by_area": {
+      "2": 0,
+      "4": 0,
+      "8": 12
+    },
+    "largest_proper_divisor": 8,
+    "prime_catalog_sizes": {
+      "2": 1,
+      "4": 1,
+      "8": 145
+    },
+    "bound_without_largest_size": 2,
+    "candidate_free_boards": 12829,
+    "histogram_of_number_of_largest_size_factors": {
+      "1": 12192,
+      "2": 375,
+      "3": 125,
+      "4": 88,
+      "5": 12,
+      "6": 32,
+      "7": 1,
+      "8": 2,
+      "10": 1,
+      "12": 1
+    },
+    "all_unpruned_layers": {
+      "12": {
+        "boards": 1,
+        "largest_total_in_layer": 12
+      },
+      "10": {
+        "boards": 1,
+        "largest_total_in_layer": 10
+      }
+    }
+  },
+  "17": {
+    "n": 17,
+    "maximum": 1,
+    "proof": "prime area, hence every board is itself prime"
+  }
+}

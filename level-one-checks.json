@@ -1,0 +1,94 @@
+{
+  "squares_geometrically_verified": {
+    "primes": [
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89,
+      97,
+      101,
+      103,
+      107,
+      109,
+      113,
+      127
+    ],
+    "count": 29,
+    "largest_area": 16129,
+    "total_distinct_board_cells_checked": 138821
+  },
+  "signed_schedules_verified": {
+    "upper": 3001,
+    "tested_odd_integers_coprime_to_3_from_5": 1000
+  },
+  "all_1285_free_nonominoes_by_triomino_tilings": {
+    "neither": 974,
+    "straight_only": 55,
+    "bent_only": 256,
+    "both": 0
+  },
+  "base_areas_geometrically_verified": [
+    8,
+    27
+  ],
+  "general_constructor_cases": {
+    "consecutive_areas": [
+      1,
+      512
+    ],
+    "additional_areas": [
+      625,
+      729,
+      1024,
+      1331,
+      1681,
+      2197
+    ],
+    "positive_pair_certificates_verified": 418,
+    "negative_cases": 100
+  },
+  "previous_exact_maxima_compared_at_areas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    1009
+  ]
+}
